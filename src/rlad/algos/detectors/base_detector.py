@@ -17,6 +17,10 @@ class BaseDetector(ABC):
     def __init__(self, observation_shape: tuple[int, ...], action_shape: tuple[int, ...], device: str = "cpu"):
         self.observation_shape = observation_shape
         self.action_shape = action_shape
+        requested_device = torch.device(device)
+        if requested_device.type == "cuda" and not torch.cuda.is_available():
+            logger.warning("CUDA is unavailable; falling back to CPU.")
+            device = "cpu"
         self.device = device
 
     @abstractmethod

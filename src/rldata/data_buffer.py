@@ -5,7 +5,7 @@ from abc import ABC, abstractmethod
 from pathlib import Path
 from typing import Any, SupportsFloat, TypeVar
 
-import gymnasium as gymnasium
+import gymnasium
 import numpy as np
 import torch
 from numpy.typing import DTypeLike
