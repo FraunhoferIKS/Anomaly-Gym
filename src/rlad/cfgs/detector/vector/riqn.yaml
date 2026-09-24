@@ -1,0 +1,19 @@
+# @package _global_
+defaults:
+  - override /trainer: null
+
+detector:
+  cls: RiqnDetector
+  cfg: {}
+
+tags:
+  model_tag: riqn
+  detector_tag: riqn
+
+data:
+  observation_type: Vector
+  train:
+    batch_size: 1
+
+trainer:
+  max_epochs: 250

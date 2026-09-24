@@ -1,0 +1,11 @@
+# @package _global_
+detector:
+  cls: MlpDmDetector
+  cfg: {}
+
+tags:
+  model_tag: mlp_dm
+  detector_tag: mlp_dm
+
+data:
+  observation_type: Vector

@@ -1,0 +1,3 @@
+env_id: SAP-Goal0
+env_kwargs:
+  observation_type: lidar

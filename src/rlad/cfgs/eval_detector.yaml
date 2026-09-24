@@ -1,0 +1,38 @@
+defaults:
+  - _self_
+  - data: default_data
+  - trainer: default_trainer
+  - detector: ???
+
+callbacks: {}
+hydra:
+  run:
+    dir: ${paths.logs}
+
+paths:
+  model_registry: ${oc.env:MODEL_REGISTRY_DIR}
+  results: ${oc.env:RESULTS_DIR}/anomaly_gym_results/${tags.experiment_name}/${tags.run_name}/${run.timestamp}
+  logs: ${oc.env:LOGS_DIR}/run_logs/${tags.experiment_name}/${tags.run_name}/${run.timestamp}
+  data_dir: ${oc.env:DATASETS_DIR}/new_v2
+
+mlflow:
+  parent_run_id: null
+  tracking_uri: ${oc.env:MLFLOW_TRACKING_URI}
+
+tags:
+  model_tag: ???
+  detector_tag: ???
+  experiment_name: eval_det_001
+  run_name: ${tags.detector_tag}/${tags.model_tag}/${tags.env_id}
+  env_id: ${data.env_id}
+  data_id: ${data.train.data_id}
+  data_type: ${data.train.observation_type}
+  detector_cls: ${detector.cls}
+  model_id: ${tags.model_tag}_${tags.data_id}_${data.env_id}
+
+run:
+  seed: 42
+  timestamp: ${now:%Y-%m-%dT%H:%M:%S.%f}
+
+save_model: true
+load_model: true

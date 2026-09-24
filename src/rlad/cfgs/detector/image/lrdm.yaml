@@ -1,0 +1,21 @@
+# @package _global_
+detector:
+  cls: LrdmDetector
+  cfg: {}
+
+tags:
+  model_tag: lrdm_xx
+  detector_tag: lrdm_xx
+
+
+data:
+  observation_type: Image
+  train:
+    batch_size: 8
+  test:
+    batch_size: 8
+
+trainer:
+  max_epochs: 200
+  callbacks:
+    PlotImagePredictionsCallback: {}

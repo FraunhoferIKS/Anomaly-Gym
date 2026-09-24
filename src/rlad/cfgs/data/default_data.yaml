@@ -1,0 +1,21 @@
+env_id: ???
+observation_type: ??? # Vector | Image
+anomaly_onset: random  # start | random
+data_dir: ./data/datasets
+data_id: ???
+
+train:
+  data_dir: ${data.data_dir}
+  data_id: ${data.data_id}
+  dataset_type: Episode
+  observation_type: ${data.observation_type}
+  batch_size: 32
+
+test:
+  data_dir: ${data.data_dir}
+  data_id: ${data.data_id}
+  dataset_type: Episode
+  observation_type: ${data.observation_type}
+  batch_size: 32
+  anomaly_splits: ["tiny", "strong"]
+  # anomaly_splits: ["tiny", "medium", "strong", "extreme"]
