@@ -1,3 +1,11 @@
+# ----------------------------------------------------------------------------------------------------------------------
+# Copyright©[2026] Fraunhofer-Gesellschaft zur Foerderung der angewandten Forschung e.V. acting on behalf of its
+# Fraunhofer-Institut für Kognitive Systeme IKS. All rights reserved.
+# This software is subject to the terms and conditions of the GNU GPLv2 (https://www.gnu.de/documents/gpl-2.0.de.html).
+#
+# Contact: tom.haider@iks.fraunhofer.de
+# ----------------------------------------------------------------------------------------------------------------------
+
 ### heavily based on: https://github.com/IntelRealSense/librealsense/blob/master/wrappers/python/examples/opencv_viewer_example.py
 ### see doc here: https://intelrealsense.github.io/librealsense/python_docs/
 import cv2

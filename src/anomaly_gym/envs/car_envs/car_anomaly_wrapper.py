@@ -1,3 +1,11 @@
+# ----------------------------------------------------------------------------------------------------------------------
+# Copyright©[2026] Fraunhofer-Gesellschaft zur Foerderung der angewandten Forschung e.V. acting on behalf of its
+# Fraunhofer-Institut für Kognitive Systeme IKS. All rights reserved.
+# This software is subject to the terms and conditions of the GNU GPLv2 (https://www.gnu.de/documents/gpl-2.0.de.html).
+#
+# Contact: tom.haider@iks.fraunhofer.de
+# ----------------------------------------------------------------------------------------------------------------------
+
 from anomaly_gym.common.base_anomaly_wrapper import BaseAnomalyWrapper
 from anomaly_gym.envs.car_envs.car_lanekeep_env import CARLaneKeepEnv
 
