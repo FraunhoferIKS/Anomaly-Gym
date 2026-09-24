@@ -54,7 +54,7 @@ Implementation based on https://pettingzoo.farama.org/environments/mpe/.
 Implemented from scratch using Carla python bindings but inspired by https://github.com/Farama-Foundation/D4RL/tree/master, using the `Town04` map from the official Carla repo.
 
 #### URMujoco Envs
-Implemented from scratch using Mujoco python bindings and a model of the Universal Robots UR3e.
+Implemented from scratch using Mujoco python bindings and a model of the Universal Robots UR3e. Simulation assets based on https://github.com/google-deepmind/mujoco_menagerie (see THIRD_PARTY_NOTICES.md)
 
 ### URRtde
 
