@@ -1,0 +1,240 @@
+action_factor:
+  light:
+    normalized_score: 0.9499257611698385
+    param: 1.8567134268537075
+  medium:
+    normalized_score: 0.8998337760057735
+    param: 2.2775551102204408
+  strong:
+    normalized_score: 0.7369224307745093
+    param: 3.1818181818181817
+  tiny:
+    normalized_score: 0.9899378286768925
+    param: 1.3607214428857715
+  extreme:
+    normalized_score: 0.5087519003365888
+    param: 4.181818181818182
+action_noise:
+  light:
+    normalized_score: 0.9497009742737313
+    param: 0.45691382765531063
+  medium:
+    normalized_score: 0.9007033463670296
+    param: 0.685370741482966
+  strong:
+    normalized_score: 0.7484043088098717
+    param: 1.1843687374749499
+  tiny:
+    normalized_score: 0.9898195197842046
+    param: 0.19238476953907815
+  extreme:
+    normalized_score: 0.4989795858005668
+    param: 1.8036072144288577
+action_offset:
+  light:
+    normalized_score: 0.9501505480659455
+    param: 0.2725450901803607
+  medium:
+    normalized_score: 0.900573206585073
+    param: 0.4128256513026052
+  strong:
+    normalized_score: 0.7487947281557419
+    param: 0.6452905811623246
+  tiny:
+    normalized_score: 0.9903341634673971
+    param: 0.1002004008016032
+  extreme:
+    normalized_score: 0.4983584641139551
+    param: 0.8176352705410821
+robot_force:
+  light:
+    normalized_score: 0.9501505480659455
+    param: 5.651302605210421
+  medium:
+    normalized_score: 0.8999225076752894
+    param: 7.274549098196393
+  strong:
+    normalized_score: 0.7436896994362582
+    param: 11.363636363636365
+  tiny:
+    normalized_score: 0.989914166898355
+    param: 3.1462925851703405
+  extreme:
+    normalized_score: 0.508278664765837
+    param: 23.73737373737374
+robot_mass:
+  light:
+    normalized_score: 0.9499671692822793
+    param: 4.114228456913828
+  medium:
+    normalized_score: 0.8997154671130857
+    param: 9.60120240480962
+  strong:
+    normalized_score: 0.7499186626362772
+    param: 33.476953907815634
+  tiny:
+    normalized_score: 0.9890209347585611
+    param: 1.7414829659318638
+  extreme:
+    normalized_score: 0.49806860732686964
+    param: 98.0
+robot_friction:
+  light:
+    normalized_score: 0.9478612709924342
+    param: 0.2605210420841683
+  medium:
+    normalized_score: 0.8961602848878137
+    param: 0.4008016032064128
+  strong:
+    normalized_score: 0.7542960916657301
+    param: 0.6212424849699398
+  tiny:
+    normalized_score: 0.9880212246153484
+    param: 0.1002004008016032
+  extreme:
+    normalized_score: 0.5034575773888044
+    param: 0.8216432865731462
+obs_factor:
+  light:
+    normalized_score: 0.9487012641305186
+    param: 1.2324649298597194
+  medium:
+    normalized_score: 0.8996622281113761
+    param: 1.3527054108216432
+  strong:
+    normalized_score: 0.7489366988269673
+    param: 1.6973947895791581
+  tiny:
+    normalized_score: 0.9901034611266556
+    param: 1.0961923847695392
+  extreme:
+    normalized_score: 0.5005176014055097
+    param: 2.507014028056112
+obs_noise:
+  light:
+    normalized_score: 0.950097309064236
+    param: 0.22044088176352705
+  medium:
+    normalized_score: 0.8994611029938067
+    param: 0.4408817635270541
+  strong:
+    normalized_score: 0.7496820448509013
+    param: 1.4929859719438878
+  tiny:
+    normalized_score: 0.9899851522339678
+    param: 0.07014028056112225
+  extreme:
+    normalized_score: 0.5224993936669251
+    param: 7.575757575757575
+obs_offset:
+  light:
+    normalized_score: 0.9505232210779124
+    param: 0.13627254509018036
+  medium:
+    normalized_score: 0.9003010961318908
+    param: 0.19639278557114226
+  strong:
+    normalized_score: 0.750036971528965
+    param: 0.4108216432865731
+  tiny:
+    normalized_score: 0.9898195197842046
+    param: 0.06012024048096192
+  extreme:
+    normalized_score: 0.5013930872114003
+    param: 0.6192384769539078
+action_drift:
+  extreme:
+    normalized_score: 0.5384404606143284
+    param: 0.01
+  light:
+    normalized_score: 0.9493105382292947
+    param: 0.00404040404040404
+  medium:
+    normalized_score: 0.8993663904844591
+    param: 0.005858585858585858
+  strong:
+    normalized_score: 0.7536057627249244
+    param: 0.00787878787878788
+  tiny:
+    normalized_score: 0.9903909319368033
+    param: 0.0007070707070707071
+action_tempnoise:
+  extreme:
+    normalized_score: 0.5017274674316068
+    param: 0.4158316633266533
+  light:
+    normalized_score: 0.9501341748280909
+    param: 0.14228456913827653
+  medium:
+    normalized_score: 0.8993504034122387
+    param: 0.1903807615230461
+  strong:
+    normalized_score: 0.7503474348436159
+    param: 0.282565130260521
+  tiny:
+    normalized_score: 0.9899928919293006
+    param: 0.03206412825651302
+action_delay:
+  extreme: n/a
+  light:
+    normalized_score: 0.9458763061811917
+    param: 9
+  medium:
+    normalized_score: 0.8991407998457261
+    param: 13
+  strong:
+    normalized_score: 0.7937252271530016
+    param: 20
+  tiny:
+    normalized_score: 0.9876780533670849
+    param: 2
+
+obs_drift:
+  extreme:
+    normalized_score: 0.5002060149994302
+    param: 0.01503006012024048
+  light:
+    normalized_score: 0.951992433511406
+    param: 0.0018036072144288577
+  medium:
+    normalized_score: 0.9016774231274394
+    param: 0.0032064128256513026
+  strong:
+    normalized_score: 0.7512931457490286
+    param: 0.006412825651302605
+  tiny:
+    normalized_score: 0.9913974610524945
+    param: 0.0002004008016032064
+
+obs_quantization:
+  extreme: n/a
+  light:
+    normalized_score: 0.950039134485264
+    param: 0.8917835671342685
+  medium:
+    normalized_score: 0.9002259232471004
+    param: 2.9458917835671343
+  strong:
+    normalized_score: 0.7505041161396084
+    param: 4.979959919839679
+  tiny:
+    normalized_score: 0.9904358725181693
+    param: 0.16032064128256512
+
+obs_tempnoise:
+  extreme:
+    normalized_score: 0.49725990630961087
+    param: 0.8036072144288576
+  light:
+    normalized_score: 0.948885589722908
+    param: 0.052104208416833664
+  medium:
+    normalized_score: 0.8992961427741752
+    param: 0.08216432865731463
+  strong:
+    normalized_score: 0.7445847177810974
+    param: 0.16432865731462926
+  tiny:
+    normalized_score: 0.9905366034616886
+    param: 0.014028056112224447
+

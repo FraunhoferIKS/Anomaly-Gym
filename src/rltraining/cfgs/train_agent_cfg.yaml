@@ -1,0 +1,26 @@
+defaults:  
+  - _self_  
+  - agent: _empty
+  - env: _empty
+  
+hydra:  
+  run:  
+    dir: ${oc.env:LOGS_DIR}/hydra_logs/${mlflow.experiment_name}/${tags.run}/${tags.timestamp}
+
+mlflow:
+  experiment_name: train_anomaly_gym
+  tracking_uri: ${oc.env:MLFLOW_TRACKING_URI}
+
+tags:
+  env: ${env.env_id}
+  agent: ${agent.name}
+  run: agent_training
+  timestamp: ${now:%Y-%m-%dT%H:%M:%S.%f}
+
+paths:
+  best_model_save_path: ${oc.env:PROJECT_ROOT}/data/checkpoints/${env.env_id}/${agent.name}/${tags.run}
+
+# general
+n_train_steps: 1_000_000
+seed: 42
+device: cuda

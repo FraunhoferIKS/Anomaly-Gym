@@ -1,0 +1,14 @@
+# @package _global_
+detector:
+  cls: KnnDetector
+  cfg:
+    aggregation: none
+    model_cfg: 
+      n_neighbors: 1
+
+tags:
+  model_tag: knn1
+  detector_tag: knn1
+
+data:
+  observation_type: Vector

@@ -1,0 +1,13 @@
+# @package _global_
+detector:
+  cls: IsoforestDetector
+  cfg:
+    model_cfg:
+      n_estimators: 100
+
+tags:
+  model_tag: iso_forest
+  detector_tag: iso_forest
+
+data:
+  observation_type: Vector

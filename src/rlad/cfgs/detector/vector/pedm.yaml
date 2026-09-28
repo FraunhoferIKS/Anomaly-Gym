@@ -1,0 +1,19 @@
+# @package _global_
+detector:
+  cls: PedmDetector
+  cfg: {}
+
+tags:
+  model_tag: pedm
+  detector_tag: pedm
+
+data:
+  observation_type: Vector
+  train:
+    dataset_type: Episode
+    batch_size: 1
+
+trainer:
+  save_best_checkpoint: false
+  optimizer_cfg:
+    lr: 0.001

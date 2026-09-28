@@ -1,0 +1,14 @@
+# @package _global_
+detector:
+  cls: OCSVMDetector
+  cfg:
+    model_cfg: 
+      gamma: auto
+
+tags:
+  model_tag: ocsvm
+  detector_tag: ocsvm
+
+data:
+  observation_type: Vector
+
